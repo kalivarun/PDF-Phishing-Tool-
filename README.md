@@ -1,1 +1,5 @@
-# PDF-Phishing-Tool-
+# PDF-Phishing-Tool
+
+how to use 
+
+bash script.sh
